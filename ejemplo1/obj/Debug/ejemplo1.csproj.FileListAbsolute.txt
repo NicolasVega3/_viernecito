@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\bin\Debug\ejemplo1.exe.config
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\bin\Debug\ejemplo1.exe
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\bin\Debug\ejemplo1.pdb
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\obj\Debug\ejemplo1.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\obj\Debug\ejemplo1.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\obj\Debug\ejemplo1.exe
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\obj\Debug\ejemplo1.pdb
+C:\Users\UPN\Desktop\semana14_viernecito\ejemplo1\obj\Debug\ejemplo1.exe.config
